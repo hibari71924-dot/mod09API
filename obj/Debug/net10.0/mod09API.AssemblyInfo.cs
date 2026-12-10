@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mod09API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d33b7b75483cd3404cb18e70567902ab490af937")]
 [assembly: System.Reflection.AssemblyProductAttribute("mod09API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mod09API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

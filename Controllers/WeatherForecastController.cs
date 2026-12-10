@@ -23,30 +23,39 @@ public class WeatherForecastController : ControllerBase
         .ToArray();
     }
 
+
+    // [HttpGet("{id}")]
+    // public WeatherForecast Get(int id)
+    // {
+    //     return new WeatherForecast
+    //     {
+    //         Date = DateOnly.FromDateTime(DateTime.Now.AddDays(id)),
+    //         TemperatureC = Random.Shared.Next(-20, 55),
+    //         Summary = Summaries[Random.Shared.Next(Summaries.Length)]
+    //     };
+    // }
+
     [HttpGet("{id}")]
     public ActionResult<string> Get(int id)
     {
-       if (id >= Summaries.Length)
-        return NotFound();
-
+        if (id >= Summaries.Length)
+            return NotFound();
         return Summaries[id];
-
     }
 
     [HttpGet("{year}/{month}/{day}")]
     public ActionResult<string> Get(int year, int month, int day)
     {
-       DateOnly d;
+        DateOnly d;
         try
         {
-            d = new (year, month, day);
+            d = new(year, month, day);
         }
         catch (Exception e)
         {
             Console.WriteLine(e);
             return BadRequest();
         }
-
         return d.ToString();
     }
 
@@ -57,4 +66,7 @@ public class WeatherForecastController : ControllerBase
         Console.WriteLine(result);
         return result;
     }
+
+
+
 }

@@ -1,6 +1,57 @@
 @mod09API_HostAddress = http://localhost:5151
 
-GET {{mod09API_HostAddress}}/weatherforecast/
+GET {{mod09API_HostAddress}}/MeetingRooms
+
+
+###
+@mid=6
+GET {{mod09API_HostAddress}}/MeetingRooms/{{mid}}
+
+###
+POST {{mod09API_HostAddress}}/MeetingRooms
+Content-Type: application/json
+
+{
+    "name": "Room 1",
+     "size": 50,
+    "projector": true,
+    "tv": false
+}
+
+###
+PUT {{mod09API_HostAddress}}/MeetingRooms/{{mid}}
+Content-Type: application/json
+
+{
+    "id": 5,
+    "name": "Room 666",
+    "size": 60,
+    "projector": true,
+    "tv": false
+}
+
+###
+
+GET {{mod09API_HostAddress}}/wf/
+Accept: application/json
+
+ 
+
+###
+@id = 1
+GET {{mod09API_HostAddress}}/wf/{{id}}
 Accept: application/json
 
 ###
+GET {{mod09API_HostAddress}}/wf/2027/1/1
+Accept: application/json
+
+###
+POST {{mod09API_HostAddress}}/wf/
+Content-Type: application/json
+
+{
+    "date": "2027-01-01",
+    "temperatureC": 25,
+    "summary": "Hot"
+}
